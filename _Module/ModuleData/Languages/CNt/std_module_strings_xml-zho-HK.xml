@@ -5,8 +5,8 @@
 	</tags>
 	<strings>
 		<string id="KWYPU_c8WfQ0r" text="拾取的武器若要求高於英雄技能，將放入隊伍物品欄而不會被裝備。" />
-		<string id="KWYPU_Rk5wD2g" text="失去破損的盾牌和用盡的投擲武器" />
-		<string id="KWYPU_p9Ns4Ty" text="戰鬥中損壞的盾牌以及用盡的投擲武器或彈藥會在任務結束後遺失。關閉 = 它們會回來，與原版相同。" />
+		<string id="KWYPU_Rk5wD2g" text="失去用盡的投擲武器" />
+		<string id="KWYPU_p9Ns4Ty" text="戰鬥中用盡的標槍、飛斧和石塊會在任務結束後失去。關閉 = 與原版一樣會恢復。" />
 		<string id="KWYPU_aN3kT7v" text="Keep What You Pick Up" />
 		<string id="KWYPU_G1hQm4s" text="一般" />
 		<string id="KWYPU_D8rVx2p" text="丟棄的物品" />
@@ -33,5 +33,10 @@
 		<string id="KWYPU_m3TzK9w" text="在此拾取的武器離開時不會保留。" />
 		<string id="KWYPU_Hs6pY1c" text="保留的武器：{ITEMS}" />
 		<string id="KWYPU_xE2jN5u" text="已移入物品欄：{ITEMS}" />
+		<string id="KWYPU_Zt8cM1v" text="失去破碎的盾牌" />
+		<string id="KWYPU_g3WnE7d" text="戰鬥中破碎的盾牌會在任務結束後失去。關閉 = 與原版一樣會恢復。" />
+		<string id="KWYPU_Xa5kR2j" text="失去用盡的彈藥" />
+		<string id="KWYPU_v6Ph9Bq" text="戰鬥中完全用盡的箭、弩矢和其他彈藥會在任務結束後失去。關閉 = 與原版一樣會恢復。" />
+		<string id="KWYPU_N0sYf4u" text="{ITEM}不能與潛行裝備一起使用。離開時會移入你的物品欄。" />
 	</strings>
 </base>

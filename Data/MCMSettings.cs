@@ -43,9 +43,18 @@ internal sealed class MCMSettings : AttributeGlobalSettings<MCMSettings>
     [SettingPropertyGroup(Texts.Ids.GroupGeneral, GroupOrder = 0)]
     public bool BlockUnusablePickup { get; set; } = ModConfiguration.BlockUnusablePickupDefault;
 
-    [SettingPropertyBool(Texts.Ids.LoseSpentName, Order = 5, RequireRestart = false, HintText = Texts.Ids.LoseSpentHint)]
+    [SettingPropertyBool(Texts.Ids.LoseShieldsName, Order = 5, RequireRestart = false, HintText = Texts.Ids.LoseShieldsHint)]
+    [SettingPropertyGroup(Texts.Ids.GroupGeneral, GroupOrder = 0)]
+    public bool LoseBrokenShields { get; set; } = ModConfiguration.LoseBrokenShieldsDefault;
+
+    // Throwing weapons only. Released property name: MCM saves by name.
+    [SettingPropertyBool(Texts.Ids.LoseSpentName, Order = 6, RequireRestart = false, HintText = Texts.Ids.LoseSpentHint)]
     [SettingPropertyGroup(Texts.Ids.GroupGeneral, GroupOrder = 0)]
     public bool LoseSpentWeapons { get; set; } = ModConfiguration.LoseSpentWeaponsDefault;
+
+    [SettingPropertyBool(Texts.Ids.LoseAmmoName, Order = 7, RequireRestart = false, HintText = Texts.Ids.LoseAmmoHint)]
+    [SettingPropertyGroup(Texts.Ids.GroupGeneral, GroupOrder = 0)]
+    public bool LoseSpentAmmo { get; set; } = ModConfiguration.LoseSpentAmmoDefault;
 
     [SettingPropertyBool(Texts.Ids.PersistDropsName, Order = 0, RequireRestart = false, HintText = Texts.Ids.PersistDropsHint)]
     [SettingPropertyGroup(Texts.Ids.GroupDropped, GroupOrder = 1)]

@@ -5,7 +5,7 @@ using TaleWorlds.MountAndBlade;
 
 namespace KeepWhatYouPickUp.Missions;
 
-// KWYPU-FEATURE: red contour on ground items above the player's skill | gate: setting:HighlightUnusable
+// KWYPU-FEATURE: red contour on ground items above the player's skill | gate: setting:Enabled + setting:HighlightUnusable
 internal sealed class UnusableItemHighlightBehavior : MissionLogic
 {
     private SpawnedItemEntity _highlighted;
@@ -14,7 +14,7 @@ internal sealed class UnusableItemHighlightBehavior : MissionLogic
     public override void OnFocusGained(Agent agent, IFocusable focusableObject, bool isInteractable)
     {
         if (agent == null || !agent.IsMainAgent || focusableObject is not SpawnedItemEntity item) return;
-        if (!ModSettings.HighlightUnusable) return;
+        if (!ModSettings.Enabled || !ModSettings.HighlightUnusable) return;
         MissionWeapon w = item.WeaponCopy;
         if (w.IsEmpty || EquipmentPersistence.MeetsSkill(agent.Character, w.Item) || !item.GameEntity.IsValid) return;
         GameEntity.CreateFromWeakEntity(item.GameEntity)?.SetContourColor(Balance.UnusableItemContourColor, true);

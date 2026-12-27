@@ -5,8 +5,8 @@
 	</tags>
 	<strings>
 		<string id="KWYPU_c8WfQ0r" text="Las armas recogidas que exigen más habilidad de la que tiene el héroe van al inventario del grupo en lugar de equiparse." />
-		<string id="KWYPU_Rk5wD2g" text="Perder escudos rotos y armas arrojadizas agotadas" />
-		<string id="KWYPU_p9Ns4Ty" text="Los escudos que se rompen y las armas arrojadizas o munición agotadas en combate se pierden tras la misión. Desactivado = vuelven, como en el juego original." />
+		<string id="KWYPU_Rk5wD2g" text="Perder armas arrojadizas agotadas" />
+		<string id="KWYPU_p9Ns4Ty" text="Las jabalinas, hachas arrojadizas y piedras agotadas en batalla se pierden tras la misión. Desactivado = vuelven, como en el juego original." />
 		<string id="KWYPU_aN3kT7v" text="Keep What You Pick Up" />
 		<string id="KWYPU_G1hQm4s" text="General" />
 		<string id="KWYPU_D8rVx2p" text="Objetos soltados" />
@@ -33,5 +33,10 @@
 		<string id="KWYPU_m3TzK9w" text="Las armas recogidas aquí no se conservan cuando te vas." />
 		<string id="KWYPU_Hs6pY1c" text="Armas conservadas: {ITEMS}" />
 		<string id="KWYPU_xE2jN5u" text="Movido a tu inventario: {ITEMS}" />
+		<string id="KWYPU_Zt8cM1v" text="Perder escudos rotos" />
+		<string id="KWYPU_g3WnE7d" text="Los escudos que se rompen en batalla se pierden tras la misión. Desactivado = vuelven, como en el juego original." />
+		<string id="KWYPU_Xa5kR2j" text="Perder munición agotada" />
+		<string id="KWYPU_v6Ph9Bq" text="Las flechas, virotes y demás munición agotada por completo en batalla se pierden tras la misión. Desactivado = vuelven, como en el juego original." />
+		<string id="KWYPU_N0sYf4u" text="{ITEM} no se puede usar con el equipo de sigilo. Pasará a tu inventario cuando te vayas." />
 	</strings>
 </base>

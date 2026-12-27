@@ -18,8 +18,7 @@ public sealed class SubModule : MBSubModuleBase
         base.OnGameStart(game, gameStarterObject);
         ModSettings.Reload();
         _harmony = new Harmony(ModInfo.HarmonyId);
-        // Assembly passed explicitly: the no-argument PatchAll() takes it from the call stack, which under the
-        // module loader can be the loader's assembly, so no patch would be applied.
+        // Assembly passed explicitly: the no-argument PatchAll() guesses it from the call stack.
         _harmony.PatchAll(typeof(SubModule).Assembly);
         if (gameStarterObject is CampaignGameStarter starter) starter.AddBehavior(new SceneDropsCampaignBehavior());
     }

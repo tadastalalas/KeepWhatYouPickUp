@@ -19,6 +19,8 @@ internal static class Texts
             .SetTextVariable("CURRENT", current);
 
     internal static TextObject PickupCivilian(TextObject item) => new TextObject(Ids.PickupCivilian).SetTextVariable("ITEM", item);
+
+    internal static TextObject PickupStealth(TextObject item) => new TextObject(Ids.PickupStealth).SetTextVariable("ITEM", item);
     #endregion
 
     #region Summary
@@ -31,8 +33,12 @@ internal static class Texts
     {
         #region Settings
         public const string EnforceSkillHint = "{=KWYPU_c8WfQ0r}Picked-up weapons above the hero's skill go to the party inventory instead of being equipped.";
-        public const string LoseSpentName = "{=KWYPU_Rk5wD2g}Lose Broken Shields And Spent Throwing Weapons";
-        public const string LoseSpentHint = "{=KWYPU_p9Ns4Ty}Shields that break and throwing weapons or ammo used up in battle are lost after the mission. Off = they come back, as in vanilla.";
+        public const string LoseShieldsName = "{=KWYPU_Zt8cM1v}Lose Broken Shields";
+        public const string LoseShieldsHint = "{=KWYPU_g3WnE7d}Shields that break in battle are lost after the mission. Off = they come back, as in vanilla.";
+        public const string LoseSpentName = "{=KWYPU_Rk5wD2g}Lose Spent Throwing Weapons";
+        public const string LoseSpentHint = "{=KWYPU_p9Ns4Ty}Javelins, throwing axes and stones used up in battle are lost after the mission. Off = they come back, as in vanilla.";
+        public const string LoseAmmoName = "{=KWYPU_Xa5kR2j}Lose Spent Ammo";
+        public const string LoseAmmoHint = "{=KWYPU_v6Ph9Bq}Arrows, bolts and other ammo used up completely in battle are lost after the mission. Off = they come back, as in vanilla.";
         public const string ModName = "{=KWYPU_aN3kT7v}Keep What You Pick Up";
         public const string GroupGeneral = "{=KWYPU_G1hQm4s}General";
         public const string GroupDropped = "{=KWYPU_D8rVx2p}Dropped Items";
@@ -59,6 +65,7 @@ internal static class Texts
         #region Pickup
         public const string PickupSkill = "{=KWYPU_q7Ld2xA}{ITEM} needs {SKILL} {REQUIRED} (you have {CURRENT}). It will be moved to your inventory when you leave.";
         public const string PickupCivilian = "{=KWYPU_Vb4nR8e}{ITEM} can't be worn with civilian clothes. It will be moved to your inventory when you leave.";
+        public const string PickupStealth = "{=KWYPU_N0sYf4u}{ITEM} can't be used with stealth gear. It will be moved to your inventory when you leave.";
         public const string PickupNotKept = "{=KWYPU_m3TzK9w}Weapons picked up here are not kept when you leave.";
         #endregion
 

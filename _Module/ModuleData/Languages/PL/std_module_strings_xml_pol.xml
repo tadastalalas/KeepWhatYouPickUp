@@ -5,8 +5,8 @@
 	</tags>
 	<strings>
 		<string id="KWYPU_c8WfQ0r" text="Podniesiona broń wymagająca wyższej umiejętności niż ma bohater trafia do ekwipunku drużyny zamiast zostać założona." />
-		<string id="KWYPU_Rk5wD2g" text="Utrata zniszczonych tarcz i zużytej broni miotanej" />
-		<string id="KWYPU_p9Ns4Ty" text="Tarcze zniszczone w walce oraz zużyta broń miotana lub amunicja przepadają po misji. Wyłączone = wracają, jak w podstawowej grze." />
+		<string id="KWYPU_Rk5wD2g" text="Utrata zużytej broni miotanej" />
+		<string id="KWYPU_p9Ns4Ty" text="Oszczepy, topory do rzucania i kamienie zużyte w bitwie przepadają po misji. Wył. = wracają, jak w oryginalnej grze." />
 		<string id="KWYPU_aN3kT7v" text="Keep What You Pick Up" />
 		<string id="KWYPU_G1hQm4s" text="Ogólne" />
 		<string id="KWYPU_D8rVx2p" text="Upuszczone przedmioty" />
@@ -33,5 +33,10 @@
 		<string id="KWYPU_m3TzK9w" text="Broń podniesiona tutaj nie zostanie zachowana po wyjściu." />
 		<string id="KWYPU_Hs6pY1c" text="Zachowana broń: {ITEMS}" />
 		<string id="KWYPU_xE2jN5u" text="Przeniesiono do ekwipunku: {ITEMS}" />
+		<string id="KWYPU_Zt8cM1v" text="Utrata zniszczonych tarcz" />
+		<string id="KWYPU_g3WnE7d" text="Tarcze zniszczone w bitwie przepadają po misji. Wył. = wracają, jak w oryginalnej grze." />
+		<string id="KWYPU_Xa5kR2j" text="Utrata zużytej amunicji" />
+		<string id="KWYPU_v6Ph9Bq" text="Strzały, bełty i inna amunicja całkowicie zużyta w bitwie przepadają po misji. Wył. = wracają, jak w oryginalnej grze." />
+		<string id="KWYPU_N0sYf4u" text="{ITEM}: nie można używać z ekwipunkiem do skradania. Przedmiot trafi do twojego ekwipunku, gdy stąd wyjdziesz." />
 	</strings>
 </base>

@@ -1,83 +1,128 @@
-[center][size=4]Weapons you [color=#93c47d]pick up[/color] in battles and scenes [color=#93c47d]stay in your equipment[/color]. Items you drop in towns, castles and villages [color=#93c47d]stay on the ground[/color] for later visits.[/size]
+[center][size=4]Weapons you [color=#93c47d]pick up[/color] in battles and scenes [color=#93c47d]stay with you[/color], even when you are knocked out.[/size]
+[size=3]Weapons you drop in towns, castles and villages [color=#93c47d]stay on the ground[/color] for later visits.[/size]
 
-[color=#93c47d][size=3]Supported game versions: 1.5.7, 1.4.8, 1.4.7.[/size][/color]
+[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color]
 
 [youtube]G-B-LrRoGqs[/youtube][/center]
 
-[color=#ffff00][size=4]What's new in v1.5.7.0[/size][/color]
-[color=#ffd966]Broken shields and used-up javelins/ammo now stay in the hero's equipment after a mission, as in vanilla. A new setting lets you lose them instead.[/color]
-[color=#93c47d]Picked-up weapons above the hero's skill go to the party inventory instead of disappearing.[/color]
-[color=#ffd966]Military weapons picked up while wearing civilian clothes go to the inventory instead of the civilian set.[/color]
-[color=#93c47d]On-screen messages when you pick up an item you cannot keep, and a list of kept and stored items when you leave.[/color]
-[color=#ffd966]Stolen Equipment Chance default lowered from 10% to 3% per day.[/color]
-[color=#93c47d]Mod Configuration Menu is no longer required.[/color]
-[color=#93c47d]More fixes - see the Changelog tab.[/color]
+[color=#ffff00][size=4]Why this mod exists[/size][/color]
+   In the unmodded game, nothing you do with your weapons during a battle counts afterwards.
+
+[color=#e06666]   You take a fine sword from a fallen lord and win the battle with it. When it is over, the sword is gone.[/color]
+[color=#ea9999]   You throw your own weapon away, and after the battle it is back in your hands.[/color]
+[color=#e06666]   A weapon you drop in a town disappears after a few minutes, and is never there on your next visit.[/color]
+
+[color=#93c47d][size=4]   This mod changes all of that.[/size][/color]
+
+[color=#ffff00][size=4]Quick answers[/size][/color]
+   This mod is [color=#93c47d]plug and play[/color]: install it together with Harmony and play.
+
+[color=#6fa8dc]   Do I have to configure something? [/color][color=#93c47d]No.[/color] The mod works right away. The settings are only there if you want to change something.
+[color=#6fa8dc]   Can I add it to an ongoing save? [/color][color=#93c47d]Yes, anytime.[/color] You don't need a new campaign.
+[color=#6fa8dc]   Will it break my save? [/color][color=#93c47d]No.[/color] It only saves the weapons you left lying in towns, castles and villages. Pick them up before you remove the mod, otherwise the save loads with a harmless warning.
+[color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It only needs Harmony.
+[color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only mods that also [color=#e06666]change your equipment after a battle[/color] may get in its way. If you see something strange with another mod, tell me.
+
+[color=#ffff00][size=4]What's new in v1.5.7.2 (since v1.5.7.1)[/size][/color]
+[color=#ffd966]   Fixed: weapons you picked up were lost when you were knocked out. Now you keep them.[/color]
+[color=#93c47d]   Fixed: the messages about weapons you cannot keep did not appear when you picked them up.[/color]
+[color=#ffd966]   Broken shields are now lost after the battle. You can turn this off.[/color]
+[color=#93c47d]   Shields, throwing weapons and ammo now have a setting each.[/color]
+[color=#ffd966]   In stealth missions, pickups stay in your stealth set. Other weapons go to your inventory.[/color]
+[color=#93c47d]   Fixed: your javelins or shield were lost when you picked up another weapon in their place.[/color]
+[color=#ffd966]   Fixed: some weapons were doubled after dropping them and picking them up again.[/color]
+[color=#93c47d]   Fixed: opening the inventory or a trade screen while walking around a town removed what you had picked up.[/color]
+[color=#ffd966]   Turning off "Enabled" now turns off the whole mod.[/color]
+[color=#93c47d]   More fixes - see the Changelog tab.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
-[color=#ffd966]Weapons picked up during a mission are written to the hero's equipment when the mission ends. Weapons you dropped are removed from it.[/color]
-[color=#93c47d]Applies to the player only, to the player and player clan heroes, or to all heroes (lords and wanderers). Simple soldiers are never affected.[/color]
-[color=#ffd966]Picked-up weapons above the hero's skill go to the party inventory instead of being equipped.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Military weapons picked up while wearing civilian clothes go to the party inventory.[/color]
-[color=#ffd966]Broken shields and used-up javelins/ammo come back after the mission, as in vanilla, or are lost for realism.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Items the player cannot use get a [/color][color=#e06666]red[/color][color=#93c47d] contour instead of the usual green one.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]The player cannot pick up items they lack the skill for.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Items the player drops never despawn during a mission (part of the Persist Dropped Items In Scenes setting).[/color]
-[color=#ffd966]Items dropped in town, castle and village scenes are saved and spawned again at the same spot on your next visit, with modifier, ammo count and banner intact.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Items left in a settlement can be stolen - a small chance per in-game day.[/color]
-[color=#ffd966]On-screen messages tell you when a picked-up item cannot be kept, and list what was kept or moved to the inventory when you leave.[/color]
-[color=#93c47d]Works with or without Mod Configuration Menu.[/color]
-[color=#ffd966]Translations for 12 languages.[/color]
+   Most features have their own setting, so you can turn off what you don't like. Three of them are off until you turn them on.
+
+[color=#6fa8dc][size=3]You keep what you pick up[/size][/color]
+[color=#ffd966]   Weapons, shields and ammo you carry at the end of a battle or a visit stay in your equipment.[/color]
+[color=#93c47d]   This also counts when you are knocked out: your men carry you off the field with what you had in your hands.[/color]
+[color=#ffd966]   Your own weapons you dropped and did not pick up again are gone.[/color]
+[color=#93c47d]   When you leave, a message lists what you kept and what went to your inventory.[/color]
+
+[color=#6fa8dc][size=3]Applies To[/size][/color]
+[color=#ffd966]   By default this is only for you. You can add the heroes of your clan, or all lords and wanderers.[/color]
+[color=#93c47d]   Simple soldiers are never affected.[/color]
+
+[color=#6fa8dc][size=3]Persist Dropped Items In Scenes[/size][/color]
+[color=#ffd966]   Weapons you drop in a town, castle or village are still there on your next visit, at the same spot and in the same condition.[/color]
+[color=#93c47d]   They no longer disappear while you are there, either.[/color]
+[color=#ffd966]   Somebody may steal them: there is a small chance for every day you are away.[/color]
+[color=#e06666]   After battles, sieges, hideouts, arena fights and tournaments, dropped weapons are cleared, as in the unmodded game.[/color]
+
+[color=#6fa8dc][size=3]Enforce Skill Requirement[/size][/color]
+[color=#ffd966]   A weapon you are not skilled enough for goes to your inventory instead of your equipment.[/color]
+[color=#93c47d]   A message tells you which skill it needs when you pick it up.[/color]
+
+[color=#6fa8dc][size=3]Civilian clothes and stealth[/size][/color]
+[color=#ffd966]   War weapons you pick up in civilian clothes go to your inventory.[/color]
+[color=#93c47d]   In stealth missions, stealth weapons stay in your stealth set. Everything else goes to your inventory.[/color]
+[color=#ffd966]   If you have no stealth set of your own yet, stealth weapons go to your inventory, too.[/color]
+
+[color=#6fa8dc][size=3]Lose Broken Shields[/size][/color]
+[color=#ffd966]   A shield that was broken in battle is gone, so you need a new one.[/color]
+
+[color=#6fa8dc][size=3]Lose Spent Throwing Weapons[/size][/color]
+[color=#ffd966]   Turn this on, and javelins, axes and knives you have thrown to the last one don't come back after the battle.[/color]
+
+[color=#6fa8dc][size=3]Lose Spent Ammo[/size][/color]
+[color=#ffd966]   Turn this on, and a quiver you shot empty is gone after the battle. One arrow left is enough to keep it.[/color]
+
+[color=#6fa8dc][size=3]Highlight Unusable Items Red[/size][/color]
+[color=#ffd966]   Weapons on the ground that you are not skilled enough for have a [/color][color=#e06666]red[/color][color=#ffd966] outline.[/color]
+
+[color=#6fa8dc][size=3]Cannot Pick Up Unavailable Items[/size][/color]
+[color=#ffd966]   Turn this on, and you cannot pick up weapons you are not skilled enough for.[/color]
 
 [center][color=#6fa8dc][size=4]Additional languages included (using copilot ai translation)[/size][/color]
 Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe[/center]
 
 [color=#ffff00][size=4]Settings[/size][/color]
-[color=#6fa8dc]General[/color]
-[color=#ffd966]Enabled[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Applies To[/color] - Player only / Player + player clan heroes / Player + all heroes, default [color=#93c47d]Player only[/color]
-[color=#ffd966]Enforce Skill Requirement[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Highlight Unusable Items Red[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Cannot Pick Up Unavailable Items[/color] - default [color=#e06666]off[/color]
-[color=#ffd966]Lose Broken Shields And Spent Throwing Weapons[/color] - default [color=#e06666]off[/color]
-[color=#6fa8dc]Dropped Items[/color]
-[color=#ffd966]Persist Dropped Items In Scenes[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Stolen Equipment Chance[/color] - 0 to 100%, default [color=#93c47d]3%[/color] (per in-game day, 0 = never)
-[color=#6fa8dc]Technical settings[/color]
-[color=#ffd966]Logging for debugging[/color] - default [color=#e06666]off[/color]
+   The blue headings under "Features" are also the names of the settings, except "You keep what you pick up" and "Civilian clothes and stealth". They are [color=#6aa84f]on[/color] by default, unless the list below says otherwise. Only these need a word more:
+[color=#ffd966]   Enabled[/color] - default [color=#6aa84f]on[/color]. Off turns off the whole mod. Weapons you left in towns stay saved.
+[color=#ffd966]   Applies To[/color] - Player only / Player + player clan heroes / Player + all heroes, default [color=#93c47d]Player only[/color]
+[color=#ffd966]   Cannot Pick Up Unavailable Items[/color] - default [color=#e06666]off[/color]
+[color=#ffd966]   Lose Spent Throwing Weapons[/color] - default [color=#e06666]off[/color]
+[color=#ffd966]   Lose Spent Ammo[/color] - default [color=#e06666]off[/color]
+[color=#ffd966]   Stolen Equipment Chance[/color] - 0 to 100%, default [color=#93c47d]3%[/color] (per in-game day, 0 = never)
+[color=#ffd966]   Logging for debugging[/color] - default [color=#e06666]off[/color]
 
-[color=#6fa8dc]With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
-[color=#6fa8dc]Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]KeepWhatYouPickUp[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
+[color=#6fa8dc]   With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+[color=#6fa8dc]   Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]KeepWhatYouPickUp[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
 
 [color=#ffff00][size=4]Game versions[/size][/color]
-[color=#93c47d]1.5.7[/color], [color=#93c47d]1.4.8[/color], [color=#93c47d]1.4.7[/color] in the same download. The mod picks the right files for your game by itself.
+[color=#93c47d]   1.5.7[/color]. For [color=#93c47d]1.4.8[/color], use the last version for it under "Old files".
 
 [color=#ffff00][size=4]Compatibility[/size][/color]
-Can be added [color=#93c47d]anytime[/color]. Stores dropped item data in save game files. Remove the mod only after picking up or losing stored items; otherwise the save will load with a harmless warning.
-Small Harmony patches (reading weapons on pickup and right before a hero goes down, blocking pickups above your skill); everything else uses mission events.
-Field battles, sieges, sally outs, naval battles, hideouts, arena and tournaments do [color=#e06666]not[/color] store dropped items - they are cleared when the fight ends, as in vanilla.
-Armor, horses and banners are never changed.
+   Can be added [color=#93c47d]anytime[/color]. Before you remove it, pick up the weapons you left in towns, castles and villages. Otherwise the save loads with a harmless warning.
+   A few small Harmony patches: they read your weapons when you pick something up, right before you go down and before an inventory screen opens, and block pickups above your skill. Everything else uses mission events.
+   Armor, horses and banners are never changed.
 
 [color=#ffff00][size=4]Requirements[/size][/color]
-[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] - [color=#e06666]required[/color].
-[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] - [color=#6aa84f]optional[/color], for changing the settings in game.
+[color=#e06666]   Required: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url]
+[color=#6aa84f]   Optional: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], for changing the settings in game.
 
 [color=#ffff00][size=4]Installation[/size][/color]
-Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
-Advisable to use [color=#ffd966]7zip[/color] to extract archive.
-Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
-Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] (if you use it) must be above it.
+   Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
+   Advisable to use [color=#ffd966]7zip[/color] to extract archive.
+   Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
+   Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] (if you use it) must be above it.
 
 [color=#ffff00][size=4]Found a problem?[/size][/color]
-Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
-Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]KeepWhatYouPickUp[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+   Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
+   Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]KeepWhatYouPickUp[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
 
 [color=#a4c2f4]General Credits:[/color]
-[url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url] who made extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
-[url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
-Mount & Blade Modding community [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
+   Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
+   Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
+   Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
 
-[color=#a4c2f4]Source On GitHub:[/color] [url=https://github.com/tadastalalas/KeepWhatYouPickUp]https://github.com/tadastalalas/KeepWhatYouPickUp[/url]
-[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous:[/color] [url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
-[color=#a4c2f4]Comprehensive Bannerlord Modding Guide:[/color] [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
-[color=#a4c2f4]Other Mods:[/color] [url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
-[color=#a4c2f4]Support Me On:[/color] [url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url] [color=#a4c2f4]or[/color] [url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]
+[color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/KeepWhatYouPickUp]https://github.com/tadastalalas/KeepWhatYouPickUp[/url]
+[color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]
+[color=#a4c2f4]Comprehensive Bannerlord Modding Guide: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/11354]Vanilla Plus Proper Modding Notes[/url]
+[color=#a4c2f4]Other Mods: [/color][url=https://www.nexusmods.com/profile/TadasTheLithuanian/mods]TadasTheLithuanian Nexus Profile[/url]
+[color=#a4c2f4]Support Me On: [/color][url=https://ko-fi.com/tadasthelithuanian]https://ko-fi.com/tadasthelithuanian[/url][color=#a4c2f4] or [/color][url=https://paypal.me/tadastalalas]https://paypal.me/tadastalalas[/url]

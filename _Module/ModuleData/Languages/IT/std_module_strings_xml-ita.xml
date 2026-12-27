@@ -5,8 +5,8 @@
 	</tags>
 	<strings>
 		<string id="KWYPU_c8WfQ0r" text="Le armi raccolte che richiedono più abilità di quella dell'eroe finiscono nell'inventario del gruppo invece di essere equipaggiate." />
-		<string id="KWYPU_Rk5wD2g" text="Perdi scudi rotti e armi da lancio esaurite" />
-		<string id="KWYPU_p9Ns4Ty" text="Gli scudi che si rompono e le armi da lancio o le munizioni esaurite in battaglia vanno persi dopo la missione. Disattivato = tornano, come nel gioco base." />
+		<string id="KWYPU_Rk5wD2g" text="Perdi le armi da lancio esaurite" />
+		<string id="KWYPU_p9Ns4Ty" text="Giavellotti, asce da lancio e pietre esauriti in battaglia vanno persi dopo la missione. Disattivato = tornano, come nel gioco base." />
 		<string id="KWYPU_aN3kT7v" text="Keep What You Pick Up" />
 		<string id="KWYPU_G1hQm4s" text="Generale" />
 		<string id="KWYPU_D8rVx2p" text="Oggetti lasciati cadere" />
@@ -33,5 +33,10 @@
 		<string id="KWYPU_m3TzK9w" text="Le armi raccolte qui non vengono tenute quando te ne vai." />
 		<string id="KWYPU_Hs6pY1c" text="Armi tenute: {ITEMS}" />
 		<string id="KWYPU_xE2jN5u" text="Spostato nel tuo inventario: {ITEMS}" />
+		<string id="KWYPU_Zt8cM1v" text="Perdi gli scudi rotti" />
+		<string id="KWYPU_g3WnE7d" text="Gli scudi che si rompono in battaglia vanno persi dopo la missione. Disattivato = tornano, come nel gioco base." />
+		<string id="KWYPU_Xa5kR2j" text="Perdi le munizioni esaurite" />
+		<string id="KWYPU_v6Ph9Bq" text="Frecce, dardi e altre munizioni esaurite del tutto in battaglia vanno perse dopo la missione. Disattivato = tornano, come nel gioco base." />
+		<string id="KWYPU_N0sYf4u" text="{ITEM} non si può usare con l'equipaggiamento furtivo. Andrà nel tuo inventario quando te ne andrai." />
 	</strings>
 </base>

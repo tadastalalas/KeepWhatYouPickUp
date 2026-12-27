@@ -5,8 +5,8 @@
 	</tags>
 	<strings>
 		<string id="KWYPU_c8WfQ0r" text="英雄のスキルを超える要求値の拾った武器は、装備されずに部隊のインベントリに入ります。" />
-		<string id="KWYPU_Rk5wD2g" text="壊れた盾と使い切った投擲武器を失う" />
-		<string id="KWYPU_p9Ns4Ty" text="戦闘で壊れた盾や使い切った投擲武器・弾薬はミッション後に失われます。オフ = バニラと同じく戻ってきます。" />
+		<string id="KWYPU_Rk5wD2g" text="使い切った投擲武器を失う" />
+		<string id="KWYPU_p9Ns4Ty" text="戦闘で使い切った投げ槍、投げ斧、石はミッション後に失われます。オフ = 通常のゲームと同じく戻ってきます。" />
 		<string id="KWYPU_aN3kT7v" text="Keep What You Pick Up" />
 		<string id="KWYPU_G1hQm4s" text="一般" />
 		<string id="KWYPU_D8rVx2p" text="落とした物" />
@@ -33,5 +33,10 @@
 		<string id="KWYPU_m3TzK9w" text="ここで拾った武器は退出時に保持されません。" />
 		<string id="KWYPU_Hs6pY1c" text="保持した武器: {ITEMS}" />
 		<string id="KWYPU_xE2jN5u" text="インベントリへ移動: {ITEMS}" />
+		<string id="KWYPU_Zt8cM1v" text="壊れた盾を失う" />
+		<string id="KWYPU_g3WnE7d" text="戦闘で壊れた盾はミッション後に失われます。オフ = 通常のゲームと同じく戻ってきます。" />
+		<string id="KWYPU_Xa5kR2j" text="使い切った弾薬を失う" />
+		<string id="KWYPU_v6Ph9Bq" text="戦闘で完全に使い切った矢、ボルト、その他の弾薬はミッション後に失われます。オフ = 通常のゲームと同じく戻ってきます。" />
+		<string id="KWYPU_N0sYf4u" text="{ITEM}は隠密装備と一緒に使えません。立ち去るときにインベントリへ移されます。" />
 	</strings>
 </base>

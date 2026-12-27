@@ -11,7 +11,10 @@ public class ModConfiguration
     public const bool EnforceSkillRequirementDefault = true;
     public const bool HighlightUnusableDefault = true;
     public const bool BlockUnusablePickupDefault = false;
+    public const bool LoseBrokenShieldsDefault = true;
+    // Throwing weapons only.
     public const bool LoseSpentWeaponsDefault = false;
+    public const bool LoseSpentAmmoDefault = false;
     public const bool PersistSceneDropsDefault = true;
     // Percent per in-game day.
     public const float StolenChanceDefault = 3f;
@@ -44,7 +47,9 @@ public class ModConfiguration
         public bool EnforceSkillRequirement { get; set; } = EnforceSkillRequirementDefault;
         public bool HighlightUnusable { get; set; } = HighlightUnusableDefault;
         public bool BlockUnusablePickup { get; set; } = BlockUnusablePickupDefault;
+        public bool LoseBrokenShields { get; set; } = LoseBrokenShieldsDefault;
         public bool LoseSpentWeapons { get; set; } = LoseSpentWeaponsDefault;
+        public bool LoseSpentAmmo { get; set; } = LoseSpentAmmoDefault;
     }
 
     public class DroppedItemsSection

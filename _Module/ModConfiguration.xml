@@ -6,7 +6,9 @@
         <EnforceSkillRequirement>true</EnforceSkillRequirement>
         <HighlightUnusable>true</HighlightUnusable>
         <BlockUnusablePickup>false</BlockUnusablePickup>
-        <LoseSpentWeapons>false</LoseSpentWeapons>
+        <LoseBrokenShields>true</LoseBrokenShields>
+        <LoseSpentWeapons>false</LoseSpentWeapons>  <!-- throwing weapons -->
+        <LoseSpentAmmo>false</LoseSpentAmmo>
     </General>
     <DroppedItems>
         <PersistSceneDrops>true</PersistSceneDrops>

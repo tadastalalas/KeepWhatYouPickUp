@@ -5,8 +5,8 @@
 	</tags>
 	<strings>
 		<string id="KWYPU_c8WfQ0r" text="Les armes ramassées dont l'exigence dépasse la compétence du héros vont dans l'inventaire du groupe au lieu d'être équipées." />
-		<string id="KWYPU_Rk5wD2g" text="Perdre les boucliers brisés et les armes de jet épuisées" />
-		<string id="KWYPU_p9Ns4Ty" text="Les boucliers brisés et les armes de jet ou munitions épuisées au combat sont perdus après la mission. Désactivé = ils reviennent, comme dans le jeu de base." />
+		<string id="KWYPU_Rk5wD2g" text="Perdre les armes de jet épuisées" />
+		<string id="KWYPU_p9Ns4Ty" text="Les javelots, haches de lancer et pierres épuisés au combat sont perdus après la mission. Désactivé = ils reviennent, comme dans le jeu de base." />
 		<string id="KWYPU_aN3kT7v" text="Keep What You Pick Up" />
 		<string id="KWYPU_G1hQm4s" text="Général" />
 		<string id="KWYPU_D8rVx2p" text="Objets lâchés" />
@@ -33,5 +33,10 @@
 		<string id="KWYPU_m3TzK9w" text="Les armes ramassées ici ne sont pas conservées à votre départ." />
 		<string id="KWYPU_Hs6pY1c" text="Armes conservées : {ITEMS}" />
 		<string id="KWYPU_xE2jN5u" text="Placé dans votre inventaire : {ITEMS}" />
+		<string id="KWYPU_Zt8cM1v" text="Perdre les boucliers brisés" />
+		<string id="KWYPU_g3WnE7d" text="Les boucliers brisés au combat sont perdus après la mission. Désactivé = ils reviennent, comme dans le jeu de base." />
+		<string id="KWYPU_Xa5kR2j" text="Perdre les munitions épuisées" />
+		<string id="KWYPU_v6Ph9Bq" text="Les flèches, carreaux et autres munitions entièrement épuisés au combat sont perdus après la mission. Désactivé = ils reviennent, comme dans le jeu de base." />
+		<string id="KWYPU_N0sYf4u" text="{ITEM} ne peut pas être utilisé avec une tenue de discrétion. L'objet ira dans votre inventaire quand vous partirez." />
 	</strings>
 </base>

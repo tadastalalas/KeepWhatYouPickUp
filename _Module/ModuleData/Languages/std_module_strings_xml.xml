@@ -5,8 +5,8 @@
 	</tags>
 	<strings>
 		<string id="KWYPU_c8WfQ0r" text="Picked-up weapons above the hero's skill go to the party inventory instead of being equipped." />
-		<string id="KWYPU_Rk5wD2g" text="Lose Broken Shields And Spent Throwing Weapons" />
-		<string id="KWYPU_p9Ns4Ty" text="Shields that break and throwing weapons or ammo used up in battle are lost after the mission. Off = they come back, as in vanilla." />
+		<string id="KWYPU_Rk5wD2g" text="Lose Spent Throwing Weapons" />
+		<string id="KWYPU_p9Ns4Ty" text="Javelins, throwing axes and stones used up in battle are lost after the mission. Off = they come back, as in vanilla." />
 		<string id="KWYPU_aN3kT7v" text="Keep What You Pick Up" />
 		<string id="KWYPU_G1hQm4s" text="General" />
 		<string id="KWYPU_D8rVx2p" text="Dropped Items" />
@@ -33,5 +33,10 @@
 		<string id="KWYPU_m3TzK9w" text="Weapons picked up here are not kept when you leave." />
 		<string id="KWYPU_Hs6pY1c" text="Weapons kept: {ITEMS}" />
 		<string id="KWYPU_xE2jN5u" text="Moved to your inventory: {ITEMS}" />
+		<string id="KWYPU_Zt8cM1v" text="Lose Broken Shields" />
+		<string id="KWYPU_g3WnE7d" text="Shields that break in battle are lost after the mission. Off = they come back, as in vanilla." />
+		<string id="KWYPU_Xa5kR2j" text="Lose Spent Ammo" />
+		<string id="KWYPU_v6Ph9Bq" text="Arrows, bolts and other ammo used up completely in battle are lost after the mission. Off = they come back, as in vanilla." />
+		<string id="KWYPU_N0sYf4u" text="{ITEM} can't be used with stealth gear. It will be moved to your inventory when you leave." />
 	</strings>
 </base>

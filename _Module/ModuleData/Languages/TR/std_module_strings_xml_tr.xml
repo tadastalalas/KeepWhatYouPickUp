@@ -5,8 +5,8 @@
 	</tags>
 	<strings>
 		<string id="KWYPU_c8WfQ0r" text="Kahramanın becerisinden yüksek gereksinimli toplanan silahlar kuşanılmak yerine grup envanterine gider." />
-		<string id="KWYPU_Rk5wD2g" text="Kırılan Kalkanları ve Tükenen Fırlatma Silahlarını Kaybet" />
-		<string id="KWYPU_p9Ns4Ty" text="Savaşta kırılan kalkanlar ve tükenen fırlatma silahları veya cephane görevden sonra kaybolur. Kapalı = orijinal oyundaki gibi geri gelirler." />
+		<string id="KWYPU_Rk5wD2g" text="Tükenen Fırlatma Silahlarını Kaybet" />
+		<string id="KWYPU_p9Ns4Ty" text="Savaşta tükenen ciritler, fırlatma baltaları ve taşlar görevden sonra kaybolur. Kapalı = orijinal oyundaki gibi geri gelirler." />
 		<string id="KWYPU_aN3kT7v" text="Keep What You Pick Up" />
 		<string id="KWYPU_G1hQm4s" text="Genel" />
 		<string id="KWYPU_D8rVx2p" text="Bırakılan Eşyalar" />
@@ -33,5 +33,10 @@
 		<string id="KWYPU_m3TzK9w" text="Burada toplanan silahlar ayrıldığında saklanmaz." />
 		<string id="KWYPU_Hs6pY1c" text="Saklanan silahlar: {ITEMS}" />
 		<string id="KWYPU_xE2jN5u" text="Envanterine taşındı: {ITEMS}" />
+		<string id="KWYPU_Zt8cM1v" text="Kırılan Kalkanları Kaybet" />
+		<string id="KWYPU_g3WnE7d" text="Savaşta kırılan kalkanlar görevden sonra kaybolur. Kapalı = orijinal oyundaki gibi geri gelirler." />
+		<string id="KWYPU_Xa5kR2j" text="Tükenen Cephaneyi Kaybet" />
+		<string id="KWYPU_v6Ph9Bq" text="Savaşta tamamen tükenen oklar, arbalet okları ve diğer cephaneler görevden sonra kaybolur. Kapalı = orijinal oyundaki gibi geri gelirler." />
+		<string id="KWYPU_N0sYf4u" text="{ITEM} gizlilik ekipmanıyla kullanılamaz. Ayrıldığında envanterine taşınacak." />
 	</strings>
 </base>

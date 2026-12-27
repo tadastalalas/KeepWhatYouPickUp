@@ -17,7 +17,7 @@ using TaleWorlds.ObjectSystem;
 
 namespace KeepWhatYouPickUp.Missions;
 
-// KWYPU-FEATURE: player drops never despawn during the mission and stay in settlement scenes between visits, with a daily steal chance | gate: setting:PersistSceneDrops + setting:StolenChance
+// KWYPU-FEATURE: player drops never despawn during the mission and stay in settlement scenes between visits, with a daily steal chance | gate: setting:Enabled + setting:PersistSceneDrops + setting:StolenChance
 internal sealed class SceneDropsMissionBehavior : MissionLogic
 {
     // Vanilla location id of the arena scene (tournaments/practice): drops there are never stored.
@@ -33,7 +33,7 @@ internal sealed class SceneDropsMissionBehavior : MissionLogic
     private readonly List<(SpawnedItemEntity Entity, float DropDays)> _tracked = [];
     private string _sceneKey;
 
-    private static bool Enabled => ModSettings.PersistSceneDrops;
+    private static bool Enabled => ModSettings.Enabled && ModSettings.PersistSceneDrops;
 
     public override void OnRemoveBehavior()
     {
@@ -79,7 +79,8 @@ internal sealed class SceneDropsMissionBehavior : MissionLogic
         Mission.OnItemDrop -= OnItemDrop;
         bool log = ModSettings.LoggingEnabled;
         if (log) KwypuLog.Debug($"OnEndMission key={_sceneKey ?? "null"} tracked={_tracked.Count}");
-        if (_sceneKey == null) return;
+        // Mod switched off during the visit: the hero gets his dropped weapons back, so what was stored before stays as it was.
+        if (_sceneKey == null || !ModSettings.Enabled) return;
         SceneDropsCampaignBehavior store = Campaign.Current?.GetCampaignBehavior<SceneDropsCampaignBehavior>();
         if (store == null)
         {
@@ -96,7 +97,7 @@ internal sealed class SceneDropsMissionBehavior : MissionLogic
                 continue;
             }
             MissionWeapon w = e.WeaponCopy;
-            if (w.IsEmpty)
+            if (w.IsEmpty || IsSpent(w))
             {
                 KwypuLog.Debug("OnEndMission skip: weapon empty");
                 continue;
@@ -117,7 +118,8 @@ internal sealed class SceneDropsMissionBehavior : MissionLogic
         // Player drops never despawn during the session; vanilla deletes lifetime items after 180s.
         HasLifeTimeSetter?.Invoke(spawned, [false]);
         DeletionTimerField?.SetValue(spawned, new Timer(Mission.CurrentTime, float.MaxValue, true));
-        bool storable = IsStorable(spawned.WeaponCopy);
+        bool storable = IsStorable(spawned.WeaponCopy)
+            && KeepPickupsMissionBehavior.Current?.CanStayInScene(agent, EquipmentPersistence.ToElement(spawned.WeaponCopy)) == true;
         if (log) KwypuLog.Debug($"OnItemDrop storable={storable} setterFound={HasLifeTimeSetter != null} timerFound={DeletionTimerField != null}");
         if (_sceneKey != null && storable)
         {
@@ -167,6 +169,9 @@ internal sealed class SceneDropsMissionBehavior : MissionLogic
         return chance > 0f && MBRandom.RandomFloat > MathF.Pow(1f - chance, days);
     }
 
+    // Vanilla never lets anyone pick up an empty quiver, so it would lie there forever.
+    private static bool IsSpent(in MissionWeapon w) => w.IsAnyConsumable() && w.Amount <= 0;
+
     private static bool IsStorable(in MissionWeapon w) =>
-        !w.IsEmpty && !w.IsBanner() && !w.Item.ItemFlags.HasAnyFlag(ItemFlags.DropOnWeaponChange | ItemFlags.DropOnAnyAction);
+        !w.IsEmpty && !IsSpent(w) && !w.IsBanner() && !w.Item.ItemFlags.HasAnyFlag(ItemFlags.DropOnWeaponChange | ItemFlags.DropOnAnyAction);
 }

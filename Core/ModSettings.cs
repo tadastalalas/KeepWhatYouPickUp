@@ -30,7 +30,12 @@ internal static class ModSettings
 
     internal static bool BlockUnusablePickup => _useMcm ? McmBlockUnusablePickup() : _xml.General.BlockUnusablePickup;
 
+    internal static bool LoseBrokenShields => _useMcm ? McmLoseBrokenShields() : _xml.General.LoseBrokenShields;
+
+    // Throwing weapons only.
     internal static bool LoseSpentWeapons => _useMcm ? McmLoseSpentWeapons() : _xml.General.LoseSpentWeapons;
+
+    internal static bool LoseSpentAmmo => _useMcm ? McmLoseSpentAmmo() : _xml.General.LoseSpentAmmo;
 
     internal static bool PersistSceneDrops => _useMcm ? McmPersistSceneDrops() : _xml.DroppedItems.PersistSceneDrops;
 
@@ -102,7 +107,13 @@ internal static class ModSettings
     private static bool McmBlockUnusablePickup() => MCMSettings.Instance?.BlockUnusablePickup ?? ModConfiguration.BlockUnusablePickupDefault;
 
     [MethodImpl(MethodImplOptions.NoInlining)]
+    private static bool McmLoseBrokenShields() => MCMSettings.Instance?.LoseBrokenShields ?? ModConfiguration.LoseBrokenShieldsDefault;
+
+    [MethodImpl(MethodImplOptions.NoInlining)]
     private static bool McmLoseSpentWeapons() => MCMSettings.Instance?.LoseSpentWeapons ?? ModConfiguration.LoseSpentWeaponsDefault;
+
+    [MethodImpl(MethodImplOptions.NoInlining)]
+    private static bool McmLoseSpentAmmo() => MCMSettings.Instance?.LoseSpentAmmo ?? ModConfiguration.LoseSpentAmmoDefault;
 
     [MethodImpl(MethodImplOptions.NoInlining)]
     private static bool McmPersistSceneDrops() => MCMSettings.Instance?.PersistSceneDrops ?? ModConfiguration.PersistSceneDropsDefault;

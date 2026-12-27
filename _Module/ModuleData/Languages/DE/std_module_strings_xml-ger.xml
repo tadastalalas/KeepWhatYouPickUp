@@ -5,8 +5,8 @@
 	</tags>
 	<strings>
 		<string id="KWYPU_c8WfQ0r" text="Aufgehobene Waffen, deren Anforderung über der Fertigkeit des Helden liegt, kommen ins Gruppeninventar, statt ausgerüstet zu werden." />
-		<string id="KWYPU_Rk5wD2g" text="Zerbrochene Schilde und verbrauchte Wurfwaffen verlieren" />
-		<string id="KWYPU_p9Ns4Ty" text="Schilde, die im Kampf zerbrechen, und aufgebrauchte Wurfwaffen oder Munition sind nach der Mission verloren. Aus = sie kommen zurück, wie im Originalspiel." />
+		<string id="KWYPU_Rk5wD2g" text="Verbrauchte Wurfwaffen verlieren" />
+		<string id="KWYPU_p9Ns4Ty" text="Im Kampf aufgebrauchte Wurfspeere, Wurfäxte und Steine sind nach der Mission verloren. Aus = sie kommen zurück, wie im Originalspiel." />
 		<string id="KWYPU_aN3kT7v" text="Keep What You Pick Up" />
 		<string id="KWYPU_G1hQm4s" text="Allgemein" />
 		<string id="KWYPU_D8rVx2p" text="Fallengelassene Gegenstände" />
@@ -33,5 +33,10 @@
 		<string id="KWYPU_m3TzK9w" text="Hier aufgehobene Waffen behältst du beim Verlassen nicht." />
 		<string id="KWYPU_Hs6pY1c" text="Behaltene Waffen: {ITEMS}" />
 		<string id="KWYPU_xE2jN5u" text="In dein Inventar verschoben: {ITEMS}" />
+		<string id="KWYPU_Zt8cM1v" text="Zerbrochene Schilde verlieren" />
+		<string id="KWYPU_g3WnE7d" text="Schilde, die im Kampf zerbrechen, sind nach der Mission verloren. Aus = sie kommen zurück, wie im Originalspiel." />
+		<string id="KWYPU_Xa5kR2j" text="Verbrauchte Munition verlieren" />
+		<string id="KWYPU_v6Ph9Bq" text="Im Kampf vollständig aufgebrauchte Pfeile, Bolzen und andere Munition sind nach der Mission verloren. Aus = sie kommen zurück, wie im Originalspiel." />
+		<string id="KWYPU_N0sYf4u" text="{ITEM} kann nicht mit Schleichausrüstung verwendet werden. Der Gegenstand kommt beim Verlassen in dein Inventar." />
 	</strings>
 </base>

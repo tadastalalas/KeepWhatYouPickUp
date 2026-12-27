@@ -5,8 +5,8 @@
 	</tags>
 	<strings>
 		<string id="KWYPU_c8WfQ0r" text="Armas recolhidas que exigem mais perícia do que o herói possui vão para o inventário do grupo em vez de serem equipadas." />
-		<string id="KWYPU_Rk5wD2g" text="Perder escudos quebrados e armas de arremesso gastas" />
-		<string id="KWYPU_p9Ns4Ty" text="Escudos que quebram e armas de arremesso ou munição esgotadas em batalha são perdidos após a missão. Desligado = eles voltam, como no jogo original." />
+		<string id="KWYPU_Rk5wD2g" text="Perder armas de arremesso esgotadas" />
+		<string id="KWYPU_p9Ns4Ty" text="Azagaias, machados de arremesso e pedras esgotados em batalha são perdidos após a missão. Desligado = eles voltam, como no jogo original." />
 		<string id="KWYPU_aN3kT7v" text="Keep What You Pick Up" />
 		<string id="KWYPU_G1hQm4s" text="Geral" />
 		<string id="KWYPU_D8rVx2p" text="Itens largados" />
@@ -33,5 +33,10 @@
 		<string id="KWYPU_m3TzK9w" text="Armas recolhidas aqui não são mantidas quando você sai." />
 		<string id="KWYPU_Hs6pY1c" text="Armas mantidas: {ITEMS}" />
 		<string id="KWYPU_xE2jN5u" text="Movido para o seu inventário: {ITEMS}" />
+		<string id="KWYPU_Zt8cM1v" text="Perder escudos quebrados" />
+		<string id="KWYPU_g3WnE7d" text="Escudos que quebram em batalha são perdidos após a missão. Desligado = eles voltam, como no jogo original." />
+		<string id="KWYPU_Xa5kR2j" text="Perder munição esgotada" />
+		<string id="KWYPU_v6Ph9Bq" text="Flechas, virotes e outras munições totalmente esgotadas em batalha são perdidas após a missão. Desligado = elas voltam, como no jogo original." />
+		<string id="KWYPU_N0sYf4u" text="{ITEM} não pode ser usado com equipamento furtivo. Irá para o seu inventário quando você sair." />
 	</strings>
 </base>

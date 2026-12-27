@@ -5,8 +5,8 @@
 	</tags>
 	<strings>
 		<string id="KWYPU_c8WfQ0r" text="영웅의 기술보다 요구치가 높은 주운 무기는 장착되지 않고 부대 인벤토리로 들어갑니다." />
-		<string id="KWYPU_Rk5wD2g" text="부서진 방패와 소진한 투척 무기 잃기" />
-		<string id="KWYPU_p9Ns4Ty" text="전투에서 부서진 방패와 다 써버린 투척 무기나 탄약은 임무 후 사라집니다. 끔 = 바닐라처럼 돌아옵니다." />
+		<string id="KWYPU_Rk5wD2g" text="다 쓴 투척 무기 잃기" />
+		<string id="KWYPU_p9Ns4Ty" text="전투에서 다 쓴 투창, 투척 도끼, 돌은 임무 후 사라집니다. 끄면 = 기본 게임처럼 돌아옵니다." />
 		<string id="KWYPU_aN3kT7v" text="Keep What You Pick Up" />
 		<string id="KWYPU_G1hQm4s" text="일반" />
 		<string id="KWYPU_D8rVx2p" text="떨어뜨린 아이템" />
@@ -33,5 +33,10 @@
 		<string id="KWYPU_m3TzK9w" text="여기서 주운 무기는 떠날 때 유지되지 않습니다." />
 		<string id="KWYPU_Hs6pY1c" text="유지한 무기: {ITEMS}" />
 		<string id="KWYPU_xE2jN5u" text="인벤토리로 이동: {ITEMS}" />
+		<string id="KWYPU_Zt8cM1v" text="부서진 방패 잃기" />
+		<string id="KWYPU_g3WnE7d" text="전투에서 부서진 방패는 임무 후 사라집니다. 끄면 = 기본 게임처럼 돌아옵니다." />
+		<string id="KWYPU_Xa5kR2j" text="다 쓴 탄약 잃기" />
+		<string id="KWYPU_v6Ph9Bq" text="전투에서 완전히 다 쓴 화살, 볼트, 기타 탄약은 임무 후 사라집니다. 끄면 = 기본 게임처럼 돌아옵니다." />
+		<string id="KWYPU_N0sYf4u" text="{ITEM}: 은신 장비와 함께 사용할 수 없습니다. 떠날 때 소지품으로 옮겨집니다." />
 	</strings>
 </base>
