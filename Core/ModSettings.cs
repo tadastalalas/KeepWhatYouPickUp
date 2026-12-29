@@ -1,7 +1,5 @@
 using System;
 using System.IO;
-using System.Reflection;
-using System.Runtime.CompilerServices;
 using System.Text;
 using System.Xml;
 using System.Xml.Linq;
@@ -14,49 +12,47 @@ namespace KeepWhatYouPickUp.Core;
 // The only place mod code reads settings from. MCM loaded -> MCM. MCM not loaded -> ModConfiguration.xml.
 internal static class ModSettings
 {
-    private const string McmAssemblyName = "MCMv5";
-
     private static ModConfiguration _xml = new();
     private static XmlSerializer? _serializer;
-    private static bool _useMcm;
+    private static McmBridge? _mcm;
 
-    internal static bool Enabled => _useMcm ? McmEnabled() : _xml.General.Enabled;
+    internal static bool Enabled => _mcm != null ? _mcm.Enabled() : _xml.General.Enabled;
 
-    internal static HeroScope Scope => _useMcm ? McmScope() : _xml.General.Scope;
+    internal static HeroScope Scope => _mcm != null ? _mcm.Scope() : _xml.General.Scope;
 
-    internal static bool EnforceSkillRequirement => _useMcm ? McmEnforceSkillRequirement() : _xml.General.EnforceSkillRequirement;
+    internal static bool EnforceSkillRequirement => _mcm != null ? _mcm.EnforceSkillRequirement() : _xml.General.EnforceSkillRequirement;
 
-    internal static bool HighlightUnusable => _useMcm ? McmHighlightUnusable() : _xml.General.HighlightUnusable;
+    internal static bool HighlightUnusable => _mcm != null ? _mcm.HighlightUnusable() : _xml.General.HighlightUnusable;
 
-    internal static bool BlockUnusablePickup => _useMcm ? McmBlockUnusablePickup() : _xml.General.BlockUnusablePickup;
+    internal static bool BlockUnusablePickup => _mcm != null ? _mcm.BlockUnusablePickup() : _xml.General.BlockUnusablePickup;
 
-    internal static bool LoseBrokenShields => _useMcm ? McmLoseBrokenShields() : _xml.General.LoseBrokenShields;
+    internal static bool LoseBrokenShields => _mcm != null ? _mcm.LoseBrokenShields() : _xml.General.LoseBrokenShields;
 
     // Throwing weapons only.
-    internal static bool LoseSpentWeapons => _useMcm ? McmLoseSpentWeapons() : _xml.General.LoseSpentWeapons;
+    internal static bool LoseSpentWeapons => _mcm != null ? _mcm.LoseSpentWeapons() : _xml.General.LoseSpentWeapons;
 
-    internal static bool LoseSpentAmmo => _useMcm ? McmLoseSpentAmmo() : _xml.General.LoseSpentAmmo;
+    internal static bool LoseSpentAmmo => _mcm != null ? _mcm.LoseSpentAmmo() : _xml.General.LoseSpentAmmo;
 
-    internal static bool PersistSceneDrops => _useMcm ? McmPersistSceneDrops() : _xml.DroppedItems.PersistSceneDrops;
+    internal static bool PersistSceneDrops => _mcm != null ? _mcm.PersistSceneDrops() : _xml.DroppedItems.PersistSceneDrops;
 
     // Percent per in-game day (0..100).
-    internal static float StolenChance => _useMcm ? McmStolenChance() : _xml.DroppedItems.StolenChance;
+    internal static float StolenChance => _mcm != null ? _mcm.StolenChance() : _xml.DroppedItems.StolenChance;
 
-    internal static bool LoggingEnabled => _useMcm ? McmLoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
+    internal static bool LoggingEnabled => _mcm != null ? _mcm.LoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
 
     private static XmlSerializer Serializer => _serializer ??= new XmlSerializer(typeof(ModConfiguration));
 
     // Called on every game start (campaign and custom battle): the pickup block also runs outside the campaign.
     internal static void Reload()
     {
-        _useMcm = false;
+        _mcm = null;
         _xml = new ModConfiguration();
 
-        if (IsMcmLoaded())
+        if (McmBridge.Current is { } mcm)
         {
-            if (McmHasSettings())
+            if (mcm.HasSettings())
             {
-                _useMcm = true;
+                _mcm = mcm;
                 return;
             }
 
@@ -66,63 +62,6 @@ internal static class ModSettings
         _xml = LoadFromFile();
         _xml.Clamp();
     }
-
-    private static bool IsMcmLoaded()
-    {
-        Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
-        for (int i = 0; i < assemblies.Length; i++)
-        {
-            if (assemblies[i].GetName().Name == McmAssemblyName) return true;
-        }
-
-        return false;
-    }
-
-    // Same mapping as the dropdown always had: 0 = player, 1 = player clan, anything else = all heroes.
-    private static HeroScope ToScope(int index) => index switch
-    {
-        0 => HeroScope.PlayerOnly,
-        1 => HeroScope.PlayerAndClan,
-        _ => HeroScope.AllHeroes,
-    };
-
-    // Every method that touches MCMSettings must be NoInlining and may only be called when MCM is loaded.
-    // Otherwise the game tries to load MCM's classes and crashes when MCM is not installed.
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHasSettings() => MCMSettings.Instance != null;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmEnabled() => MCMSettings.Instance?.Enabled ?? ModConfiguration.EnabledDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static HeroScope McmScope() => MCMSettings.Instance?.Scope is { } scope ? ToScope(scope.SelectedIndex) : ModConfiguration.ScopeDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmEnforceSkillRequirement() => MCMSettings.Instance?.EnforceSkillRequirement ?? ModConfiguration.EnforceSkillRequirementDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHighlightUnusable() => MCMSettings.Instance?.HighlightUnusable ?? ModConfiguration.HighlightUnusableDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmBlockUnusablePickup() => MCMSettings.Instance?.BlockUnusablePickup ?? ModConfiguration.BlockUnusablePickupDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoseBrokenShields() => MCMSettings.Instance?.LoseBrokenShields ?? ModConfiguration.LoseBrokenShieldsDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoseSpentWeapons() => MCMSettings.Instance?.LoseSpentWeapons ?? ModConfiguration.LoseSpentWeaponsDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoseSpentAmmo() => MCMSettings.Instance?.LoseSpentAmmo ?? ModConfiguration.LoseSpentAmmoDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmPersistSceneDrops() => MCMSettings.Instance?.PersistSceneDrops ?? ModConfiguration.PersistSceneDropsDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static float McmStolenChance() => MCMSettings.Instance?.StolenChance ?? ModConfiguration.StolenChanceDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoggingEnabled() => MCMSettings.Instance?.LoggingEnabled ?? ModConfiguration.LoggingEnabledDefault;
 
     private static ModConfiguration LoadFromFile()
     {

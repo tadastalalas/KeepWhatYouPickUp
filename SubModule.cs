@@ -12,6 +12,12 @@ public sealed class SubModule : MBSubModuleBase
 {
     private Harmony? _harmony;
 
+    protected override void OnSubModuleLoad()
+    {
+        base.OnSubModuleLoad();
+        McmBridge.Load();
+    }
+
     // Every game (campaign and custom battle): the pickup block patch also runs outside the campaign.
     protected override void OnGameStart(Game game, IGameStarter gameStarterObject)
     {

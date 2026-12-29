@@ -23,7 +23,8 @@
 [color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It only needs Harmony.
 [color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only mods that also [color=#e06666]change your equipment after a battle[/color] may get in its way. If you see something strange with another mod, tell me.
 
-[color=#ffff00][size=4]What's new in v1.5.7.2 (since v1.5.7.1)[/size][/color]
+[color=#ffff00][size=4]What's new in v1.5.7.3 (since v1.5.7.1)[/size][/color]
+[color=#93c47d]   Fixed: the game stopped at launch when Mod Configuration Menu was not installed. It is optional again.[/color]
 [color=#ffd966]   Fixed: weapons you picked up were lost when you were knocked out. Now you keep them.[/color]
 [color=#93c47d]   Fixed: the messages about weapons you cannot keep did not appear when you picked them up.[/color]
 [color=#ffd966]   Broken shields are now lost after the battle. You can turn this off.[/color]
