@@ -11,7 +11,7 @@ By default it only affects you. It can also include the heroes of your clan, or 
 
 ## Features
 
-All features, with their settings and source files, are listed in [FEATURES.md](FEATURES.md).
+All features are described on the [Nexus page](https://www.nexusmods.com/mountandblade2bannerlord/mods/13870).
 
 ## Building
 
